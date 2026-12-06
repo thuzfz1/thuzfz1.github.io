@@ -1,200 +1,206 @@
 {
   "basics": {
-    "name": "Albert Einstein",
-    "label": "Scientist",
+    "name": "Fanzhi Zeng",
+    "label": "Ph.D. student, The University of Texas at Austin",
     "image": "",
-    "email": "albert@einstein.de",
-    "phone": "(912) 123-4567",
-    "url": "https://alshedivat.github.io/al-folio/",
-    "summary": "A German-born theoretical physicist, widely ranked among the greatest and most influential scientists of all time",
+    "email": "terencezfz@gmail.com",
+    "phone": "",
+    "url": "https://thuzfz1.github.io",
+    "summary": "I train large language models with reinforcement learning so that they collaborate better with the people who use them. My work covers RL post-training from multi-turn interaction, reward modeling for RLHF, and pluralistic alignment.",
     "location": {
-      "address": "2712 Broadway St",
-      "postalCode": "CA 94115",
-      "city": "San Francisco",
-      "countryCode": "US",
-      "region": "California"
+      "city": "Austin",
+      "region": "Texas",
+      "countryCode": "US"
     },
     "profiles": [
       {
-        "network": "Twitter",
-        "username": "AlbertEinstein",
-        "url": "https://twitter.com/AlbertEinstein"
+        "network": "Google Scholar",
+        "username": "Fanzhi Zeng",
+        "url": "https://scholar.google.com/citations?user=Q86vH0AAAAAJ"
+      },
+      {
+        "network": "GitHub",
+        "username": "thuzfz1",
+        "url": "https://github.com/thuzfz1"
       }
     ]
   },
   "work": [
     {
-      "name": "Institute for Advanced Study, Princeton University",
-      "position": "Professor of Theoretical Physics",
-      "url": "https://example.com",
-      "startDate": "1933-01-01",
-      "endDate": "1955-01-01",
-      "summary": "Teaching at Palmer Physical Laboratory (now 302 Frist Campus Center). While not a professor at Princeton, I associated with the physics professors and continued to give lectures on campus.",
-      "highlights": ["Relativity"]
-    }
-  ],
-  "volunteer": [
+      "name": "HUMAIN Lab, The University of Texas at Austin",
+      "position": "Ph.D. Student",
+      "url": "https://leqiliu.github.io/",
+      "startDate": "2025",
+      "summary": "Advisor: Prof. Liu Leqi",
+      "highlights": [
+        "Reinforcement learning post-training for multi-turn collaboration (first author). Proposed Collaborative Theory of Mind (CToM), in which an LLM predicts the user's reply to its draft and revises before responding. Built the training pipeline: GRPO on online multi-turn rollouts with an LLM user simulator, rewarded for task success and low user effort. With Qwen3-8B, CToM raised task scores 4.4 to 7.5% over naive GRPO on math, coding, and writing, and cut user replies 8 to 17% on coding and writing.",
+        "Pluralistic alignment via personalized RLHF, with the UK AI Security Institute. Fine-tuned Llama-3.1-8B with P-DPO (learned user embeddings, LoRA) and pooled DPO. In a blind study with 530 people from 52 countries, participants preferred both to the base model and to personalized prompting.",
+        "On-policy distillation. Trained student models with on-policy distillation, where a teacher supervises the student's own samples, and showed that offline curriculum-guided distillation (CLPD) is competitive with it on GSM8K."
+      ]
+    },
     {
-      "organization": "People's Climate March",
-      "location": "Zurich, Switzerland",
-      "position": "Lead Organizer",
-      "url": "https://example.com",
-      "startDate": "2014-04-01",
-      "endDate": "2015-07-01",
-      "summary": "Lead organizer for the New York City branch of the People's Climate March, the largest climate march in history.",
-      "highlights": ["Awarded 'Climate Hero' award by Greenpeace for my efforts organizing the march.", "Men of the year 2014 by Time magazine"]
+      "name": "University of Southern California",
+      "position": "Visiting Student Intern",
+      "url": "https://jyzhao.net/lab.html",
+      "startDate": "2024-07-01",
+      "endDate": "2024-12-01",
+      "summary": "Advisor: Prof. Jieyu Zhao",
+      "highlights": [
+        "Designed a DPO-loss variant for math reasoning that keeps or raises the likelihood of preferred answers while lowering that of rejected ones.",
+        "Reproduced and benchmarked recent preference-optimization algorithms on the same tasks."
+      ]
+    },
+    {
+      "name": "PAIR Lab, Peking University",
+      "position": "Visiting Student Intern",
+      "url": "https://pair-lab.com/people/",
+      "startDate": "2023-09-01",
+      "endDate": "2024-04-01",
+      "summary": "Advisor: Prof. Yaodong Yang",
+      "highlights": [
+        "Reward generalization in RLHF (co-first author, Findings of ACL 2025). Designed an algorithm that builds tree-structured preference data for reward modeling, reaching a 65% average win rate against chain-structured baselines on three NLP tasks at no extra annotation cost."
+      ]
+    },
+    {
+      "name": "Tsinghua University",
+      "position": "Student Intern",
+      "url": "https://www.tsinghua.edu.cn/en/",
+      "startDate": "2022-02-01",
+      "endDate": "2023-06-01",
+      "summary": "Advisor: Prof. Xiang Li",
+      "highlights": [
+        "Multi-agent RL. Trained multiple robots to play football with MADDPG and a hand-designed reward function."
+      ]
     }
   ],
   "education": [
     {
-      "institution": "University of Zurich, Zurich, Switzerland",
-      "location": "Zurich, Switzerland",
-      "url": "https://www.uzh.ch/",
-      "area": "Software Development",
-      "studyType": "PhD",
-      "startDate": "1905-01-01",
-      "endDate": "1905-01-01",
-      "score": "10",
-      "courses": ["Theory of Relativity"]
-    }
-  ],
-  "awards": [
-    {
-      "title": "Nobel Prize in Physics",
-      "date": "1921-11-01",
-      "awarder": "Royal Swedish Academy of Sciences",
-      "url": "https://www.nobelprize.org/prizes/physics/1921/einstein/biographical/",
-      "summary": "The Nobel Prizes are five separate prizes that, according to Alfred Nobel's will of 1895, are awarded to 'those who, during the preceding year, have conferred the greatest benefit to humankind.'"
-    }
-  ],
-  "certificates": [
-    {
-      "name": "Machine Learning",
-      "date": "2018-01-01",
-      "issuer": "Stanford University",
-      "url": "https://example.com",
-      "icon": "fa-solid fa-location-dot"
+      "institution": "The University of Texas at Austin",
+      "url": "https://www.utexas.edu/",
+      "area": "Information, Risk, and Operations Management (Use-Inspired AI)",
+      "studyType": "Ph.D.",
+      "startDate": "2025",
+      "courses": []
     },
     {
-      "name": "Quantum Computing",
-      "date": "2018-01-01",
-      "issuer": "Stanford University",
-      "url": "https://example.com",
-      "icon": "fa-solid fa-tag"
-    },
-    {
-      "name": "Quantum Information",
-      "date": "2018-01-01",
-      "issuer": "Stanford University",
-      "url": "https://example.com",
-      "icon": "fa-solid fa-envelope"
-    },
-    {
-      "name": "Quantum Cryptography",
-      "date": "2018-01-01",
-      "issuer": "Stanford University",
-      "url": "https://example.com",
-      "icon": "fa-solid fa-hashtag"
-    },
-    {
-      "name": "Quantum Communication",
-      "date": "2018-01-01",
-      "issuer": "Stanford University",
-      "url": "https://example.com",
-      "icon": "fa-solid fa-calendar"
-    },
-    {
-      "name": "Quantum Teleportation",
-      "date": "2018-01-01",
-      "issuer": "Stanford University",
-      "url": "https://example.com",
-      "icon": "fa-solid fa-clipboard-check"
+      "institution": "Tsinghua University",
+      "url": "https://www.tsinghua.edu.cn/en/",
+      "area": "Automation, minor in Psychology",
+      "studyType": "B.Eng.",
+      "startDate": "2021",
+      "endDate": "2025",
+      "courses": []
     }
   ],
   "publications": [
     {
-      "name": "Zur Elektrody/namik bewegter Körper",
-      "publisher": "Annalen der Physik",
-      "releaseDate": "1905-06-30",
-      "url": "https://en.wikisource.org/wiki/Translation:On_the_Electrodynamics_of_Moving_Bodies",
-      "summary": "It concerned an interpretation of the Michelson–Morley experiment and the properties of light and time. Special relativity incorporates the principle that the speed of light is the same for all inertial observers regardless of the state of motion of the source."
+      "name": "Collaborative Theory of Mind: Learning to Self-Revise by Anticipating User Responses",
+      "publisher": "arXiv:2610.12872",
+      "releaseDate": "2026-10",
+      "url": "https://arxiv.org/abs/2610.12872",
+      "summary": "Fanzhi Zeng, Anubrata Das, Maytal Saar-Tsechansky, Liu Leqi"
     },
     {
-      "name": "Über einen die Erzeugung und Verwandlung des Lichtes betreffenden heuristischen Gesichtspunkt",
-      "publisher": "Annalen der Physik",
-      "releaseDate": "1905-03-18",
-      "url": "https://de.wikisource.org/wiki/Über_einen_die_Erzeugung_und_Verwandlung_des_Lichtes_betreffenden_heuristischen_Gesichtspunkt",
-      "summary": "In the second paper, he applied the quantum theory to light to explain the photoelectric effect. In particular, he used the idea of light quanta (photons) to explain experimental results, but stressed the importance of the experimental results. The importance of his work on the photoelectric effect earned him the Nobel Prize in Physics in 1921."
+      "name": "PRISM-X: Experiments on Personalised Fine-Tuning with Human and Simulated Users",
+      "publisher": "arXiv:2605.13307",
+      "releaseDate": "2026-05",
+      "url": "https://arxiv.org/abs/2605.13307",
+      "summary": "Hannah Rose Kirk, Liu Leqi, Fanzhi Zeng, Henry Davidson, Bertie Vidgen, Christopher Summerfield, Scott A. Hale"
     },
     {
-      "name": "Die Grundlage der allgemeinen Relativitätstheorie",
-      "publisher": "Annalen der Physik",
-      "releaseDate": "1916-03-20",
-      "url": "https://de.wikisource.org/wiki/Die_Grundlage_der_allgemeinen_Relativitätstheorie",
-      "summary": "The publication of the theory of general relativity made him internationally famous. He was professor of physics at the universities of Zurich (1909–1911) and Prague (1911–1912), before he returned to ETH Zurich (1912–1914)."
+      "name": "Curriculum Learning-Guided Progressive Distillation in Large Language Models",
+      "publisher": "arXiv:2605.11260",
+      "releaseDate": "2026-05",
+      "url": "https://arxiv.org/abs/2605.11260",
+      "summary": "Jincheng Cao, Fanzhi Zeng, Leqi Liu, Aryan Mokhtari"
+    },
+    {
+      "name": "Linear Representation Transferability Hypothesis: Leveraging Small Models to Steer Large Models",
+      "publisher": "arXiv:2506.00653",
+      "releaseDate": "2025-06",
+      "url": "https://arxiv.org/abs/2506.00653",
+      "summary": "Femi Bello, Anubrata Das, Fanzhi Zeng, Fangcong Yin, Liu Leqi"
+    },
+    {
+      "name": "Reward Generalization in RLHF: A Topological Perspective",
+      "publisher": "Findings of ACL 2025",
+      "releaseDate": "2025-05",
+      "url": "https://arxiv.org/abs/2402.10184",
+      "summary": "Tianyi Qiu*, Fanzhi Zeng*, Jiaming Ji*, Dong Yan*, Kaile Wang, Jiayi Zhou, Yang Han, Josef Dai, Xuehai Pan, Yaodong Yang (* equal contribution)"
+    },
+    {
+      "name": "AI Alignment: A Contemporary Survey",
+      "publisher": "ACM Computing Surveys",
+      "releaseDate": "2025",
+      "url": "https://arxiv.org/abs/2310.19852",
+      "summary": "Jiaming Ji, ..., Fanzhi Zeng, ..., Wen Gao"
+    }
+  ],
+  "awards": [
+    {
+      "title": "Scholarship for Science and Technology Innovation Excellence",
+      "date": "2023",
+      "awarder": "Tsinghua University",
+      "url": "https://www.tsinghua.edu.cn/en/",
+      "summary": ""
+    },
+    {
+      "title": "First Prize as team leader, Student Software Design Competition",
+      "date": "2023",
+      "awarder": "Tsinghua University",
+      "url": "https://www.tsinghua.edu.cn/en/",
+      "summary": ""
+    },
+    {
+      "title": "Scholarship for Academic Excellence",
+      "date": "2022",
+      "awarder": "Tsinghua University",
+      "url": "https://www.tsinghua.edu.cn/en/",
+      "summary": ""
     }
   ],
   "skills": [
     {
-      "name": "Physics",
-      "level": "Master",
+      "name": "RL training",
       "icon": "fa-solid fa-hashtag",
       "keywords": [
-        "Quantum Mechanics",
-        "Quantum Computing",
-        "Quantum Information",
-        "Quantum Cryptography",
-        "Quantum Communication",
-        "Quantum Teleportation"
+        "GRPO",
+        "PPO",
+        "MADDPG",
+        "DPO and P-DPO",
+        "Reward modeling",
+        "On-policy distillation",
+        "User simulators",
+        "LoRA"
       ]
-    }
-  ],
-  "languages": [
-    {
-      "language": "German",
-      "fluency": "Native speaker",
-      "icon": ""
     },
     {
-      "language": "English",
-      "fluency": "Fluent",
-      "icon": ""
+      "name": "Tools",
+      "icon": "fa-solid fa-hashtag",
+      "keywords": [
+        "Python",
+        "PyTorch",
+        "Hugging Face Transformers",
+        "DeepSpeed",
+        "C++",
+        "Java",
+        "MATLAB",
+        "Git",
+        "Docker",
+        "LaTeX"
+      ]
     }
   ],
   "interests": [
     {
-      "name": "Physics",
+      "name": "Research",
       "icon": "fa-solid fa-tag",
       "keywords": [
-        "Quantum Mechanics",
-        "Quantum Computing",
-        "Quantum Information",
-        "Quantum Cryptography",
-        "Quantum Communication",
-        "Quantum Teleportation"
+        "LLM alignment",
+        "Reward hacking in LLMs",
+        "Multi-agent LLM collaboration",
+        "User-aware LLMs"
       ]
-    }
-  ],
-  "references": [
-    {
-      "name": "Professor John Doe",
-      "icon": "fa-solid fa-laptop",
-      "reference": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam condimentum, diam quis convallis euismod, arcu mi ullamcorper lorem, a vestibulum nunc magna at sem. Sed in risus ac felis varius blandit. D"
-    },
-    {
-      "name": "Professor John Doe",
-      "icon": "fa-solid fa-thumbtack",
-      "reference": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam condimentum, diam quis convallis euismod, arcu mi ullamcorper lorem, a vestibulum nunc magna at sem. Sed in risus ac felis varius blandit. D"
-    }
-  ],
-  "projects": [
-    {
-      "name": "Quantum Computing",
-      "summary": "Quantum computing is the use of quantum-mechanical phenomena such as superposition and entanglement to perform computation. Computers that perform quantum computations are known as quantum computers.",
-      "highlights": ["Quantum Teleportation", "Quantum Cryptography"],
-      "startDate": "2018-01-01",
-      "endDate": "2018-01-01",
-      "url": "https://example.com"
     }
   ]
 }
