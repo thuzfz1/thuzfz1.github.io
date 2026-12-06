@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: Ph.D. student at <a href='https://www.utexas.edu/'>The University of Texas at Austin</a>, <a href='https://leqiliu.github.io/'>HUMAIN Lab</a>
+subtitle: Ph.D. student at <a href='https://www.utexas.edu/'>The University of Texas at Austin</a>, <a href='https://www.humain-lab.ai/'>HUMAIN Lab</a>
 
 profile:
   align: right
@@ -31,6 +31,6 @@ I'm a second-year Ph.D. student at The University of Texas at Austin, advised by
 
 My recent work is on post-training: reinforcement learning from multi-turn interaction with user simulators, reward modeling for RLHF, and pluralistic alignment through personalized fine-tuning. I'm also interested in reward hacking, multi-agent LLM collaboration, and models that anticipate what their users need.
 
-Before UT, I received my B.Eng. in Automation with a minor in Psychology from Tsinghua University. I was a visiting student with [Prof. Jieyu Zhao](https://jyzhao.net/lab.html) at the University of Southern California and with [Prof. Yaodong Yang](https://pair-lab.com/people/) at Peking University's PAIR Lab.
+Before UT, I received my B.Eng. in Automation with a minor in Psychology from Tsinghua University. I was a visiting student with [Prof. Jieyu Zhao](https://jyzhao.net/lab.html) at the University of Southern California and with [Prof. Yaodong Yang](https://yangyaodong.com/) at Peking University's PAIR Lab.
 
 **I'm looking for a research internship for summer 2027.** If my work fits your team, please get in touch.
