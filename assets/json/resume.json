@@ -68,9 +68,7 @@
       "startDate": "2022-02-01",
       "endDate": "2023-06-01",
       "summary": "Advisor: Prof. Xiang Li",
-      "highlights": [
-        "Multi-agent RL. Trained multiple robots to play football with MADDPG and a hand-designed reward function."
-      ]
+      "highlights": ["Multi-agent RL. Trained multiple robots to play football with MADDPG and a hand-designed reward function."]
     }
   ],
   "education": [
@@ -163,44 +161,19 @@
     {
       "name": "RL training",
       "icon": "fa-solid fa-hashtag",
-      "keywords": [
-        "GRPO",
-        "PPO",
-        "MADDPG",
-        "DPO and P-DPO",
-        "Reward modeling",
-        "On-policy distillation",
-        "User simulators",
-        "LoRA"
-      ]
+      "keywords": ["GRPO", "PPO", "MADDPG", "DPO and P-DPO", "Reward modeling", "On-policy distillation", "User simulators", "LoRA"]
     },
     {
       "name": "Tools",
       "icon": "fa-solid fa-hashtag",
-      "keywords": [
-        "Python",
-        "PyTorch",
-        "Hugging Face Transformers",
-        "DeepSpeed",
-        "C++",
-        "Java",
-        "MATLAB",
-        "Git",
-        "Docker",
-        "LaTeX"
-      ]
+      "keywords": ["Python", "PyTorch", "Hugging Face Transformers", "DeepSpeed", "C++", "Java", "MATLAB", "Git", "Docker", "LaTeX"]
     }
   ],
   "interests": [
     {
       "name": "Research",
       "icon": "fa-solid fa-tag",
-      "keywords": [
-        "LLM alignment",
-        "Reward hacking in LLMs",
-        "Multi-agent LLM collaboration",
-        "User-aware LLMs"
-      ]
+      "keywords": ["LLM alignment", "Reward hacking in LLMs", "Multi-agent LLM collaboration", "User-aware LLMs"]
     }
   ]
 }
